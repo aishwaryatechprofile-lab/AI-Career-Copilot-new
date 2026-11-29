@@ -55,7 +55,7 @@ Return only a valid JSON object with the required fields.
             responseMimeType: "application/json"
           }
         }),
-        signal: AbortSignal.timeout(45000)
+        signal: AbortSignal.timeout(60000)
       }
     );
 
@@ -95,3 +95,4 @@ Return only a valid JSON object with the required fields.
     });
   }
 };
+
