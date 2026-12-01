@@ -32,7 +32,7 @@ It uses Google's Gemini API to analyze resumes and provide useful suggestions fo
 https://ai-career-copilot-new.vercel.app/
 
 ## GitHub Repository
-https://github.com/aishwaryatechprofile-lab/AI-Career-Copilot-new
+https://github.com/aishwaryatechprofile-lab/apnoai-final-aishwarya
 
 ## Deployment
 Deployed using Vercel. The Gemini API key is securely stored as an environment variable.
